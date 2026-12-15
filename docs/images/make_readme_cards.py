@@ -47,6 +47,7 @@ SHORT = {
     "RbcTcsWorld_Pharmaceuticals_PMC": "PMC",
     "RbcTcsWorld-EPMS": "EPMS",
     "RbcTcsWorld_PharmaPackQMS_Serialization": "Serializ.",
+    "dhoom-vivekananda-samiti": "Dhoom",
     "BhojanAloy-Food-Coffee-Shop-POS-System": "BhojanAloy",
     "AndroidUIAppiumTest_MyDemoEcommerce": "MyDemo",
     "OrangeHRM_TestAutomation_TestNG_Junit5": "OrangeHRM",
@@ -127,7 +128,7 @@ def github_stats():
     w, h = 1000, 400
     langs = ", ".join(f"{n} {p}" for n, p, _ in LANGUAGES)
     p = [f'<svg width="{w}" height="{h}" viewBox="0 0 {w} {h}" xmlns="http://www.w3.org/2000/svg" role="img" '
-         f'aria-label="GitHub stats, {STATS_AS_OF}: {repos} public repositories, all updated in November 2026, {WITH_CI} with green CI; '
+         f'aria-label="GitHub stats, {STATS_AS_OF}: {repos} public repositories, all updated since November 2026, {WITH_CI} with green CI; '
          f'tests per repository for the ten largest after the flagships; languages over all repositories as GitHub counts them (percent): {langs}.">',
          f'<rect width="{w}" height="{h}" rx="14" fill="{BG}"/>',
          text(32, 48, "GitHub Stats", 24, TITLE, 700),
