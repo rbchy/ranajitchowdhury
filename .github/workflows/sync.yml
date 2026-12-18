@@ -1,0 +1,52 @@
+# Keeps this portfolio README in step with rbchy/rbchy, by itself.
+#
+# rbchy/rbchy updates data/portfolio.json every 2 hours from each repository's own portfolio-stats.json.
+# Every 2 hours (half an hour later), and by hand (Actions → "Sync from rbchy" → Run workflow), this:
+#   1. copies those numbers into docs/portfolio.json (keeping this repository's note),
+#   2. rewrites the numbers in README.md (headline, pies, alt texts, mind map, the repository's own lines),
+#   3. regenerates the project tables and the SVG cards,
+#   4. runs the same checks as CI and commits only if they pass.
+# A new or removed repository is not written by a machine: the run fails and asks for a hand update.
+name: Sync from rbchy
+
+on:
+  schedule:
+    - cron: "47 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Copy the numbers from rbchy/rbchy
+        run: python3 docs/sync_from_profile.py
+
+      - name: Regenerate the tables and cards, then check everything
+        run: |
+          python3 docs/make_project_tables.py
+          python3 docs/images/make_readme_cards.py
+          python3 tests/check_portfolio.py
+          python3 docs/make_project_tables.py --check
+
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet; then echo "Nothing changed."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/portfolio.json README.md docs/images
+          git commit -m "Sync from rbchy: $(python3 -c "import json;d=json.load(open('docs/portfolio.json'));print(f\"{sum(r['tests'] for r in d['repos']):,} automated tests ({d['as_of']})\")")"
+          git push
