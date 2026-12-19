@@ -35,7 +35,7 @@ The flagship is a complete test system around an online store: **1,489 tests beh
 ![Followers](https://img.shields.io/github/followers/rbchy?label=followers)
 ![Last commit](https://img.shields.io/github/last-commit/rbchy/ranajitchowdhury?label=last%20update)
 
-The cards are drawn from [`docs/portfolio.json`](docs/portfolio.json) (one entry per repository, 14 Dec 2026) by [`docs/images/make_readme_cards.py`](docs/images/make_readme_cards.py). The CI badges in this README are live.
+The cards are drawn from [`docs/portfolio.json`](docs/portfolio.json) (one entry per repository, 14 Dec 2026; copied from [rbchy/rbchy](https://github.com/rbchy/rbchy) every 2 hours by the *Sync from rbchy* workflow, where each repository's own CI reports its test count) by [`docs/images/make_readme_cards.py`](docs/images/make_readme_cards.py). The CI badges in this README are live.
 
 ## 📈 GitHub Stats
 
