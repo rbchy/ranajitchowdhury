@@ -1,5 +1,5 @@
 {
-  "as_of": "18 Dec 2026",
+  "as_of": "19 Dec 2026",
   "note": "Copy of rbchy/rbchy data/portfolio.json, kept in step by .github/workflows/sync.yml (docs/sync_from_profile.py). rbchy/rbchy updates it by itself from each repository's portfolio-stats.json. Test numbers are the latest green CI run of each repository on its main branch.",
   "areas": [
     {
@@ -42,8 +42,8 @@
       "name": "RbcTcsWorld_ECommerceSuite",
       "area": "app",
       "stack": "Java 21 · Spring Boot 4.1 · PostgreSQL · React",
-      "tests": 1489,
-      "result": "1,489 tests · 18 / 18 gates",
+      "tests": 1492,
+      "result": "1,492 tests · 18 / 18 gates",
       "workflow": "ci.yml",
       "flagship": true
     },
