@@ -1,7 +1,7 @@
-<svg width="1000" height="400" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub stats, 21 Dec 2026: 38 public repositories, all updated since November 2026, 38 with green CI; tests per repository for the ten largest after the flagships; languages over all repositories as GitHub counts them (percent): Java 71.6, JavaScript 8.9, CSS 8.9, HTML 3.7, TypeScript 3.4, Gherkin 1.8, Python 0.9, Other 0.8.">
+<svg width="1000" height="400" viewBox="0 0 1000 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub stats, 23 Dec 2026: 38 public repositories, all updated since November 2026, 38 with green CI; tests per repository for the ten largest after the flagships; languages over all repositories as GitHub counts them (percent): Java 71.6, JavaScript 8.9, CSS 8.9, HTML 3.7, TypeScript 3.4, Gherkin 1.8, Python 0.9, Other 0.8.">
 <rect width="1000" height="400" rx="14" fill="#12313f"/>
 <text x="32" y="48" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#f4b04a" text-anchor="start">GitHub Stats</text>
-<text x="32" y="72" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9fbac2" text-anchor="start">github.com/rbchy · 21 Dec 2026</text>
+<text x="32" y="72" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#9fbac2" text-anchor="start">github.com/rbchy · 23 Dec 2026</text>
 <rect x="32" y="96" width="138" height="60" rx="10" fill="#1b4253"/>
 <text x="46" y="126" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">38</text><text x="46" y="145" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9fbac2" text-anchor="start">public repositories</text>
 <rect x="182" y="96" width="138" height="60" rx="10" fill="#1b4253"/>
@@ -13,7 +13,7 @@
 <rect x="32" y="236" width="138" height="60" rx="10" fill="#1b4253"/>
 <text x="46" y="266" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">2</text><text x="46" y="285" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9fbac2" text-anchor="start">CI systems</text>
 <rect x="182" y="236" width="138" height="60" rx="10" fill="#1b4253"/>
-<text x="196" y="266" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">5,896</text><text x="196" y="285" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9fbac2" text-anchor="start">automated tests</text>
+<text x="196" y="266" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">5,947</text><text x="196" y="285" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9fbac2" text-anchor="start">automated tests</text>
 <text x="360" y="96" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e8f1f3" text-anchor="start">Tests per repository (ten largest after the two flagships)</text>
 <line x1="360" y1="262" x2="968" y2="262" stroke="#9fbac2" stroke-opacity=".4"/>
 <rect x="368.0" y="122.0" width="44.8" height="140.0" rx="3" fill="#f4b04a"/>
@@ -25,21 +25,21 @@
 <rect x="489.6" y="228.9" width="44.8" height="33.1" rx="3" fill="#f4b04a"/>
 <text x="512.0" y="223.9" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">160</text>
 <text x="512.0" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">Payroll app</text>
-<rect x="550.4" y="238.2" width="44.8" height="23.8" rx="3" fill="#f4b04a"/>
-<text x="572.8" y="233.2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">115</text>
-<text x="572.8" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">ClinTrial</text>
-<rect x="611.2" y="244.4" width="44.8" height="17.6" rx="3" fill="#4fb3a9"/>
-<text x="633.6" y="239.4" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">85</text>
-<text x="633.6" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">NorthFace</text>
-<rect x="672.0" y="245.2" width="44.8" height="16.8" rx="3" fill="#f4b04a"/>
-<text x="694.4" y="240.2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">81</text>
-<text x="694.4" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">PMC</text>
-<rect x="732.8" y="245.7" width="44.8" height="16.3" rx="3" fill="#f4b04a"/>
-<text x="755.2" y="240.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">79</text>
-<text x="755.2" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">EPMS</text>
-<rect x="793.6" y="245.9" width="44.8" height="16.1" rx="3" fill="#f4b04a"/>
-<text x="816.0" y="240.9" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">78</text>
-<text x="816.0" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">Serializ.</text>
+<rect x="550.4" y="235.3" width="44.8" height="26.7" rx="3" fill="#f4b04a"/>
+<text x="572.8" y="230.3" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">129</text>
+<text x="572.8" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">Serializ.</text>
+<rect x="611.2" y="238.2" width="44.8" height="23.8" rx="3" fill="#f4b04a"/>
+<text x="633.6" y="233.2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">115</text>
+<text x="633.6" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">ClinTrial</text>
+<rect x="672.0" y="244.4" width="44.8" height="17.6" rx="3" fill="#4fb3a9"/>
+<text x="694.4" y="239.4" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">85</text>
+<text x="694.4" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">NorthFace</text>
+<rect x="732.8" y="245.2" width="44.8" height="16.8" rx="3" fill="#f4b04a"/>
+<text x="755.2" y="240.2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">81</text>
+<text x="755.2" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">PMC</text>
+<rect x="793.6" y="245.7" width="44.8" height="16.3" rx="3" fill="#f4b04a"/>
+<text x="816.0" y="240.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">79</text>
+<text x="816.0" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">EPMS</text>
 <rect x="854.4" y="246.3" width="44.8" height="15.7" rx="3" fill="#f4b04a"/>
 <text x="876.8" y="241.3" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">76</text>
 <text x="876.8" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">BhojanAloy</text>
@@ -71,5 +71,5 @@
 <rect x="935.2" y="338" width="14.8" height="12" rx="3" fill="#5b9a3a"/>
 <rect x="952.1" y="338" width="6.4" height="12" rx="3" fill="#3572A5"/>
 <rect x="960.5" y="338" width="5.5" height="12" rx="3" fill="#9fbac2"/>
-<text x="32" y="372" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9fbac2" text-anchor="start">GitHub's own byte count over all 38 repositories (21 Dec 2026). Bar colours = area, as in the status board.</text>
+<text x="32" y="372" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9fbac2" text-anchor="start">GitHub's own byte count over all 38 repositories (23 Dec 2026). Bar colours = area, as in the status board.</text>
 </svg>

@@ -1,5 +1,5 @@
 {
-  "as_of": "21 Dec 2026",
+  "as_of": "23 Dec 2026",
   "note": "Copy of rbchy/rbchy data/portfolio.json, kept in step by .github/workflows/sync.yml (docs/sync_from_profile.py). rbchy/rbchy updates it by itself from each repository's portfolio-stats.json. Test numbers are the latest green CI run of each repository on its main branch.",
   "areas": [
     {
@@ -91,8 +91,8 @@
       "name": "RbcTcsWorld_PharmaPackQMS_Serialization",
       "area": "app",
       "stack": "Java · desktop builds (Windows, macOS, Linux)",
-      "tests": 78,
-      "result": "78 / 78",
+      "tests": 129,
+      "result": "129 / 129",
       "workflow": "ci.yml"
     },
     {
