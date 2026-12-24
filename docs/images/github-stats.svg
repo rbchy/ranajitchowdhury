@@ -13,38 +13,38 @@
 <rect x="32" y="236" width="138" height="60" rx="10" fill="#1b4253"/>
 <text x="46" y="266" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">2</text><text x="46" y="285" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9fbac2" text-anchor="start">CI systems</text>
 <rect x="182" y="236" width="138" height="60" rx="10" fill="#1b4253"/>
-<text x="196" y="266" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">6,026</text><text x="196" y="285" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9fbac2" text-anchor="start">automated tests</text>
+<text x="196" y="266" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff" text-anchor="start">6,146</text><text x="196" y="285" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#9fbac2" text-anchor="start">automated tests</text>
 <text x="360" y="96" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e8f1f3" text-anchor="start">Tests per repository (ten largest after the two flagships)</text>
 <line x1="360" y1="262" x2="968" y2="262" stroke="#9fbac2" stroke-opacity=".4"/>
 <rect x="368.0" y="122.0" width="44.8" height="140.0" rx="3" fill="#f4b04a"/>
-<text x="390.4" y="117.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">677</text>
+<text x="390.4" y="117.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">706</text>
 <text x="390.4" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">Dhoom</text>
-<rect x="428.8" y="208.2" width="44.8" height="53.8" rx="3" fill="#f4b04a"/>
-<text x="451.2" y="203.2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">260</text>
-<text x="451.2" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">Payroll tests</text>
-<rect x="489.6" y="219.0" width="44.8" height="43.0" rx="3" fill="#f4b04a"/>
-<text x="512.0" y="214.0" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">208</text>
-<text x="512.0" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">Serializ.</text>
-<rect x="550.4" y="228.9" width="44.8" height="33.1" rx="3" fill="#f4b04a"/>
-<text x="572.8" y="223.9" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">160</text>
+<rect x="428.8" y="202.7" width="44.8" height="59.3" rx="3" fill="#f4b04a"/>
+<text x="451.2" y="197.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">299</text>
+<text x="451.2" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">Serializ.</text>
+<rect x="489.6" y="210.4" width="44.8" height="51.6" rx="3" fill="#f4b04a"/>
+<text x="512.0" y="205.4" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">260</text>
+<text x="512.0" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">Payroll tests</text>
+<rect x="550.4" y="230.3" width="44.8" height="31.7" rx="3" fill="#f4b04a"/>
+<text x="572.8" y="225.3" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">160</text>
 <text x="572.8" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">Payroll app</text>
-<rect x="611.2" y="238.2" width="44.8" height="23.8" rx="3" fill="#f4b04a"/>
-<text x="633.6" y="233.2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">115</text>
+<rect x="611.2" y="239.2" width="44.8" height="22.8" rx="3" fill="#f4b04a"/>
+<text x="633.6" y="234.2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">115</text>
 <text x="633.6" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">ClinTrial</text>
-<rect x="672.0" y="244.4" width="44.8" height="17.6" rx="3" fill="#4fb3a9"/>
-<text x="694.4" y="239.4" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">85</text>
+<rect x="672.0" y="245.1" width="44.8" height="16.9" rx="3" fill="#4fb3a9"/>
+<text x="694.4" y="240.1" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">85</text>
 <text x="694.4" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">NorthFace</text>
-<rect x="732.8" y="245.2" width="44.8" height="16.8" rx="3" fill="#f4b04a"/>
-<text x="755.2" y="240.2" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">81</text>
+<rect x="732.8" y="245.9" width="44.8" height="16.1" rx="3" fill="#f4b04a"/>
+<text x="755.2" y="240.9" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">81</text>
 <text x="755.2" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">PMC</text>
-<rect x="793.6" y="245.7" width="44.8" height="16.3" rx="3" fill="#f4b04a"/>
-<text x="816.0" y="240.7" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">79</text>
+<rect x="793.6" y="246.3" width="44.8" height="15.7" rx="3" fill="#f4b04a"/>
+<text x="816.0" y="241.3" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">79</text>
 <text x="816.0" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">EPMS</text>
-<rect x="854.4" y="246.3" width="44.8" height="15.7" rx="3" fill="#f4b04a"/>
-<text x="876.8" y="241.3" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">76</text>
+<rect x="854.4" y="246.9" width="44.8" height="15.1" rx="3" fill="#f4b04a"/>
+<text x="876.8" y="241.9" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">76</text>
 <text x="876.8" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">BhojanAloy</text>
-<rect x="915.2" y="246.5" width="44.8" height="15.5" rx="3" fill="#8fb8de"/>
-<text x="937.6" y="241.5" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">75</text>
+<rect x="915.2" y="247.1" width="44.8" height="14.9" rx="3" fill="#8fb8de"/>
+<text x="937.6" y="242.1" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#e8f1f3" text-anchor="middle">75</text>
 <text x="937.6" y="278" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#9fbac2" text-anchor="middle">MyDemo</text>
 <text x="32" y="326" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#e8f1f3" text-anchor="start">Languages</text>
 <circle cx="136" cy="321" r="5" fill="#b07219"/>
