@@ -1,5 +1,5 @@
 {
-  "as_of": "24 Dec 2026",
+  "as_of": "26 Dec 2026",
   "note": "Copy of rbchy/rbchy data/portfolio.json, kept in step by .github/workflows/sync.yml (docs/sync_from_profile.py). rbchy/rbchy updates it by itself from each repository's portfolio-stats.json. Test numbers are the latest green CI run of each repository on its main branch.",
   "areas": [
     {
@@ -123,8 +123,8 @@
       "name": "dhoom-vivekananda-samiti",
       "area": "app",
       "stack": "React 19 · Vite · Supabase · PostgreSQL RLS · GitHub Actions · GitHub Pages",
-      "tests": 706,
-      "result": "706 / 706 (428 Playwright E2E · 190 DB security · 88 unit)",
+      "tests": 710,
+      "result": "710 / 710 (432 Playwright E2E · 190 DB security · 88 unit)",
       "workflow": "ci.yml"
     },
     {

@@ -18,7 +18,7 @@
 
 </div>
 
-Test automation across **web, mobile and API** with **Selenium, Playwright, Cypress, Appium, REST Assured, Postman, Cucumber and Behave**. Each of the 36 code repositories has a GitHub Actions pipeline that builds the project and runs its tests on every push. This portfolio and the profile site (rbchy) check themselves too, which makes 38 pipelines, all green. That is **6,277 automated tests**, counted per repository. Several suites run on real infrastructure: a MySQL 8 service, an Android 13 emulator, or three browsers.
+Test automation across **web, mobile and API** with **Selenium, Playwright, Cypress, Appium, REST Assured, Postman, Cucumber and Behave**. Each of the 36 code repositories has a GitHub Actions pipeline that builds the project and runs its tests on every push. This portfolio and the profile site (rbchy) check themselves too, which makes 38 pipelines, all green. That is **6,281 automated tests**, counted per repository. Several suites run on real infrastructure: a MySQL 8 service, an Android 13 emulator, or three browsers.
 
 The flagship is a complete test system around an online store: **1,489 tests behind 18 CI quality gates**. Its code now runs **[RbcTcsWorld Shop](https://github.com/rbchy/RbcTcsWorld)** (2,039 tests, 19 gates) on its way to a live store: first an Amazon affiliate site, later its own shop. Behind it are four decades of enterprise systems work, from container terminal management (NAVIS SPARCS N4) to GMP pharmaceutical packaging.
 
@@ -28,18 +28,18 @@ The flagship is a complete test system around an online store: **1,489 tests beh
 
 ## 🚦 Portfolio Status Board
 
-<img src="docs/images/portfolio-status.svg" alt="Portfolio status board, 24 Dec 2026: 38 public repositories, 38 with green CI in GitHub Actions, 6,277 automated tests across them, 2,039 tests and 19 CI gates in the Shop, 40+ years in technology; 12 featured projects: 2 flagship, 2 active, 8 stable" width="100%">
+<img src="docs/images/portfolio-status.svg" alt="Portfolio status board, 26 Dec 2026: 38 public repositories, 38 with green CI in GitHub Actions, 6,281 automated tests across them, 2,039 tests and 19 CI gates in the Shop, 40+ years in technology; 12 featured projects: 2 flagship, 2 active, 8 stable" width="100%">
 
 [![Suite CI](https://github.com/rbchy/RbcTcsWorld_ECommerceSuite/actions/workflows/ci.yml/badge.svg)](https://github.com/rbchy/RbcTcsWorld_ECommerceSuite/actions/workflows/ci.yml)
 [![Shop CI](https://github.com/rbchy/RbcTcsWorld/actions/workflows/ci.yml/badge.svg)](https://github.com/rbchy/RbcTcsWorld/actions/workflows/ci.yml)
 ![Followers](https://img.shields.io/github/followers/rbchy?label=followers)
 ![Last commit](https://img.shields.io/github/last-commit/rbchy/ranajitchowdhury?label=last%20update)
 
-The cards are drawn from [`docs/portfolio.json`](docs/portfolio.json) (one entry per repository, 24 Dec 2026; copied from [rbchy/rbchy](https://github.com/rbchy/rbchy) every 2 hours by the *Sync from rbchy* workflow, where each repository's own CI reports its test count) by [`docs/images/make_readme_cards.py`](docs/images/make_readme_cards.py). The CI badges in this README are live.
+The cards are drawn from [`docs/portfolio.json`](docs/portfolio.json) (one entry per repository, 26 Dec 2026; copied from [rbchy/rbchy](https://github.com/rbchy/rbchy) every 2 hours by the *Sync from rbchy* workflow, where each repository's own CI reports its test count) by [`docs/images/make_readme_cards.py`](docs/images/make_readme_cards.py). The CI badges in this README are live.
 
 ## 📈 GitHub Stats
 
-<img src="docs/images/github-stats.svg" alt="GitHub stats, 24 Dec 2026: 38 public repositories, 38 with green CI, 6,277 automated tests; tests per repository for the ten largest after the flagships: Dhoom Vivekananda Samiti 706, Payroll automation 260, Payroll app 160, ClinTrial 115, NorthFace 85, PMC 81, EPMS 79, Serialization 430, BhojanAloy 76, MyDemo 75; languages: Java 71.6 %, JavaScript 8.9 %, CSS 8.9 %, HTML 3.7 %, TypeScript 3.4 %, Gherkin 1.8 %, Python 0.9 %, other 0.8 %" width="100%">
+<img src="docs/images/github-stats.svg" alt="GitHub stats, 26 Dec 2026: 38 public repositories, 38 with green CI, 6,281 automated tests; tests per repository for the ten largest after the flagships: Dhoom Vivekananda Samiti 710, Payroll automation 260, Payroll app 160, ClinTrial 115, NorthFace 85, PMC 81, EPMS 79, Serialization 430, BhojanAloy 76, MyDemo 75; languages: Java 71.6 %, JavaScript 8.9 %, CSS 8.9 %, HTML 3.7 %, TypeScript 3.4 %, Gherkin 1.8 %, Python 0.9 %, other 0.8 %" width="100%">
 
 ---
 
@@ -90,8 +90,8 @@ pie showData
 
 ```mermaid
 pie showData
-    title 6,277 automated tests by area (latest green CI run per repository)
-    "Full-stack applications" : 5586
+    title 6,281 automated tests by area (latest green CI run per repository)
+    "Full-stack applications" : 5590
     "Web UI automation" : 391
     "Mobile (Appium)" : 240
     "API automation" : 60
@@ -158,7 +158,7 @@ mindmap
       Pharma: QMS · Serialization · PMC · PPES
       Payroll app + automation
       EPMS · ClinTrial · Inventory · BhojanAloy POS
-      Dhoom Vivekananda Samiti · 706 tests
+      Dhoom Vivekananda Samiti · 710 tests
     Web UI
       QA Brains in 6 stacks
       Amazon · NorthFace · Guru99
@@ -306,7 +306,7 @@ Every row comes from [`docs/portfolio.json`](docs/portfolio.json). The CI column
 
 <!-- projects:start -->
 
-### 💻 Full-stack applications (each tested in CI) · 13 repositories · 5,586 tests
+### 💻 Full-stack applications (each tested in CI) · 13 repositories · 5,590 tests
 
 | Project | Stack | Latest CI result | CI |
 |---|---|---|---|
@@ -321,7 +321,7 @@ Every row comes from [`docs/portfolio.json`](docs/portfolio.json). The CI column
 | [BhojanAloy-Food-Coffee-Shop-POS-System](https://github.com/rbchy/BhojanAloy-Food-Coffee-Shop-POS-System) | Java Swing · MySQL | 76 / 76 | [![CI](https://github.com/rbchy/BhojanAloy-Food-Coffee-Shop-POS-System/actions/workflows/ci.yml/badge.svg)](https://github.com/rbchy/BhojanAloy-Food-Coffee-Shop-POS-System/actions/workflows/ci.yml) |
 | [RbcTcsWorld\_PharmaPackQMS](https://github.com/rbchy/RbcTcsWorld_PharmaPackQMS) | Java · GMP packaging QMS | 66 / 66 | [![CI](https://github.com/rbchy/RbcTcsWorld_PharmaPackQMS/actions/workflows/ci.yml/badge.svg)](https://github.com/rbchy/RbcTcsWorld_PharmaPackQMS/actions/workflows/ci.yml) |
 | [PPES-Pharmaceutical-Packaging-Management](https://github.com/rbchy/PPES-Pharmaceutical-Packaging-Management) | Java 17 · MySQL 8 · DAO / MVC | 49 / 49 | [![CI](https://github.com/rbchy/PPES-Pharmaceutical-Packaging-Management/actions/workflows/ci.yml/badge.svg)](https://github.com/rbchy/PPES-Pharmaceutical-Packaging-Management/actions/workflows/ci.yml) |
-| [dhoom-vivekananda-samiti](https://github.com/rbchy/dhoom-vivekananda-samiti) | React 19 · Vite · Supabase · PostgreSQL RLS · GitHub Actions · GitHub Pages | 706 / 706 (428 Playwright E2E · 190 DB security · 88 unit) | [![CI](https://github.com/rbchy/dhoom-vivekananda-samiti/actions/workflows/ci.yml/badge.svg)](https://github.com/rbchy/dhoom-vivekananda-samiti/actions/workflows/ci.yml) |
+| [dhoom-vivekananda-samiti](https://github.com/rbchy/dhoom-vivekananda-samiti) | React 19 · Vite · Supabase · PostgreSQL RLS · GitHub Actions · GitHub Pages | 710 / 710 (432 Playwright E2E · 190 DB security · 88 unit) | [![CI](https://github.com/rbchy/dhoom-vivekananda-samiti/actions/workflows/ci.yml/badge.svg)](https://github.com/rbchy/dhoom-vivekananda-samiti/actions/workflows/ci.yml) |
 | [InventoryControlManagement\_JavaMySql](https://github.com/rbchy/InventoryControlManagement_JavaMySql) | Java 17 · MySQL 8 · JDBC | 33 / 33 | [![CI](https://github.com/rbchy/InventoryControlManagement_JavaMySql/actions/workflows/ci.yml/badge.svg)](https://github.com/rbchy/InventoryControlManagement_JavaMySql/actions/workflows/ci.yml) |
 
 ### 🌐 Web UI automation (BDD) · 16 repositories · 391 tests
